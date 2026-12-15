@@ -49,15 +49,15 @@ Creative developer making playful websites, small tools and worlds that shouldn'
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=keenranlee&amp;show_icons=true&amp;hide_rank=true&amp;custom_title=Keenran%20%2F%20Signal&amp;ring_color=B8C7E6&amp;bg_color=0A0C12&amp;title_color=B8C7E6&amp;text_color=A3A7B1&amp;icon_color=D3B9D9&amp;hide_border=true&amp;border_radius=16">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=keenranlee&amp;show_icons=true&amp;hide_rank=true&amp;custom_title=Keenran%20%2F%20Signal&amp;ring_color=4F6182&amp;bg_color=F8F5ED&amp;title_color=4F6182&amp;text_color=65635A&amp;icon_color=855F7A&amp;hide_border=true&amp;border_radius=16">
-    <img src="https://github-readme-stats.vercel.app/api?username=keenranlee&amp;show_icons=true&amp;hide_rank=true&amp;custom_title=Keenran%20%2F%20Signal&amp;ring_color=4F6182&amp;bg_color=F8F5ED&amp;title_color=4F6182&amp;text_color=65635A&amp;icon_color=855F7A&amp;hide_border=true&amp;border_radius=16" alt="Keenran's GitHub stats" width="455">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=keenranlee&amp;show_icons=true&amp;rank_icon=github&amp;custom_title=Keenran%20%2F%20Signal&amp;ring_color=B8C7E6&amp;bg_color=0A0C12&amp;title_color=B8C7E6&amp;text_color=A3A7B1&amp;icon_color=D3B9D9&amp;hide_border=true&amp;border_radius=16">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=keenranlee&amp;show_icons=true&amp;rank_icon=github&amp;custom_title=Keenran%20%2F%20Signal&amp;ring_color=4F6182&amp;bg_color=F8F5ED&amp;title_color=4F6182&amp;text_color=65635A&amp;icon_color=855F7A&amp;hide_border=true&amp;border_radius=16">
+    <img src="https://github-readme-stats.vercel.app/api?username=keenranlee&amp;show_icons=true&amp;rank_icon=github&amp;custom_title=Keenran%20%2F%20Signal&amp;ring_color=4F6182&amp;bg_color=F8F5ED&amp;title_color=4F6182&amp;text_color=65635A&amp;icon_color=855F7A&amp;hide_border=true&amp;border_radius=16" alt="Keenran's GitHub stats" width="450">
   </picture>
   &nbsp;&nbsp;
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=keenranlee&amp;layout=compact&amp;langs_count=6&amp;custom_title=Most%20used%20languages&amp;bg_color=0A0C12&amp;title_color=B8C7E6&amp;text_color=A3A7B1&amp;hide_border=true&amp;border_radius=16">
     <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=keenranlee&amp;layout=compact&amp;langs_count=6&amp;custom_title=Most%20used%20languages&amp;bg_color=F8F5ED&amp;title_color=4F6182&amp;text_color=65635A&amp;hide_border=true&amp;border_radius=16">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=keenranlee&amp;layout=compact&amp;langs_count=6&amp;custom_title=Most%20used%20languages&amp;bg_color=F8F5ED&amp;title_color=4F6182&amp;text_color=65635A&amp;hide_border=true&amp;border_radius=16" alt="Most used languages" width="340">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=keenranlee&amp;layout=compact&amp;langs_count=6&amp;custom_title=Most%20used%20languages&amp;bg_color=F8F5ED&amp;title_color=4F6182&amp;text_color=65635A&amp;hide_border=true&amp;border_radius=16" alt="Most used languages" width="342">
   </picture>
 </p>
 
@@ -141,24 +141,24 @@ Creative developer making playful websites, small tools and worlds that shouldn'
 <p align="center">
   <a href="https://github.com/keenranlee/keenranlee.github.io">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=keenranlee&amp;repo=keenranlee.github.io&amp;show_owner=false&amp;bg_color=0A0C12&amp;title_color=B8C7E6&amp;text_color=A3A7B1&amp;icon_color=D3B9D9&amp;hide_border=true&amp;border_radius=16">
-      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=keenranlee&amp;repo=keenranlee.github.io&amp;show_owner=false&amp;bg_color=F8F5ED&amp;title_color=4F6182&amp;text_color=65635A&amp;icon_color=855F7A&amp;hide_border=true&amp;border_radius=16">
-      <img src="https://github-readme-stats.vercel.app/api/pin/?username=keenranlee&amp;repo=keenranlee.github.io&amp;show_owner=false&amp;bg_color=F8F5ED&amp;title_color=4F6182&amp;text_color=65635A&amp;icon_color=855F7A&amp;hide_border=true&amp;border_radius=16" alt="Keenran / Signal — trilingual portfolio, notebook and private studio" width="400">
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=keenranlee&amp;repo=keenranlee.github.io&amp;show_owner=false&amp;description_lines_count=2&amp;bg_color=0A0C12&amp;title_color=B8C7E6&amp;text_color=A3A7B1&amp;icon_color=D3B9D9&amp;hide_border=true&amp;border_radius=16">
+      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=keenranlee&amp;repo=keenranlee.github.io&amp;show_owner=false&amp;description_lines_count=2&amp;bg_color=F8F5ED&amp;title_color=4F6182&amp;text_color=65635A&amp;icon_color=855F7A&amp;hide_border=true&amp;border_radius=16">
+      <img src="https://github-readme-stats.vercel.app/api/pin/?username=keenranlee&amp;repo=keenranlee.github.io&amp;show_owner=false&amp;description_lines_count=2&amp;bg_color=F8F5ED&amp;title_color=4F6182&amp;text_color=65635A&amp;icon_color=855F7A&amp;hide_border=true&amp;border_radius=16" alt="Keenran / Signal — trilingual portfolio, notebook and private studio" width="400">
     </picture>
   </a>
   &nbsp;
   <a href="https://github.com/STAR-0501/pmss-pro">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=STAR-0501&amp;repo=pmss-pro&amp;show_owner=false&amp;bg_color=0A0C12&amp;title_color=B8C7E6&amp;text_color=A3A7B1&amp;icon_color=D3B9D9&amp;hide_border=true&amp;border_radius=16">
-      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=STAR-0501&amp;repo=pmss-pro&amp;show_owner=false&amp;bg_color=F8F5ED&amp;title_color=4F6182&amp;text_color=65635A&amp;icon_color=855F7A&amp;hide_border=true&amp;border_radius=16">
-      <img src="https://github-readme-stats.vercel.app/api/pin/?username=STAR-0501&amp;repo=pmss-pro&amp;show_owner=false&amp;bg_color=F8F5ED&amp;title_color=4F6182&amp;text_color=65635A&amp;icon_color=855F7A&amp;hide_border=true&amp;border_radius=16" alt="PMSS-Pro — physics motion simulation platform" width="400">
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=STAR-0501&amp;repo=pmss-pro&amp;show_owner=false&amp;description_lines_count=2&amp;bg_color=0A0C12&amp;title_color=B8C7E6&amp;text_color=A3A7B1&amp;icon_color=D3B9D9&amp;hide_border=true&amp;border_radius=16">
+      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=STAR-0501&amp;repo=pmss-pro&amp;show_owner=false&amp;description_lines_count=2&amp;bg_color=F8F5ED&amp;title_color=4F6182&amp;text_color=65635A&amp;icon_color=855F7A&amp;hide_border=true&amp;border_radius=16">
+      <img src="https://github-readme-stats.vercel.app/api/pin/?username=STAR-0501&amp;repo=pmss-pro&amp;show_owner=false&amp;description_lines_count=2&amp;bg_color=F8F5ED&amp;title_color=4F6182&amp;text_color=65635A&amp;icon_color=855F7A&amp;hide_border=true&amp;border_radius=16" alt="PMSS-Pro — physics motion simulation platform" width="400">
     </picture>
   </a>
   <a href="https://github.com/keenranlee/turing-complete">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=keenranlee&amp;repo=turing-complete&amp;show_owner=false&amp;bg_color=0A0C12&amp;title_color=B8C7E6&amp;text_color=A3A7B1&amp;icon_color=D3B9D9&amp;hide_border=true&amp;border_radius=16">
-      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=keenranlee&amp;repo=turing-complete&amp;show_owner=false&amp;bg_color=F8F5ED&amp;title_color=4F6182&amp;text_color=65635A&amp;icon_color=855F7A&amp;hide_border=true&amp;border_radius=16">
-      <img src="https://github-readme-stats.vercel.app/api/pin/?username=keenranlee&amp;repo=turing-complete&amp;show_owner=false&amp;bg_color=F8F5ED&amp;title_color=4F6182&amp;text_color=65635A&amp;icon_color=855F7A&amp;hide_border=true&amp;border_radius=16" alt="Turing Complete — from one NAND gate to a working CPU in the browser" width="400">
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=keenranlee&amp;repo=turing-complete&amp;show_owner=false&amp;description_lines_count=2&amp;bg_color=0A0C12&amp;title_color=B8C7E6&amp;text_color=A3A7B1&amp;icon_color=D3B9D9&amp;hide_border=true&amp;border_radius=16">
+      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=keenranlee&amp;repo=turing-complete&amp;show_owner=false&amp;description_lines_count=2&amp;bg_color=F8F5ED&amp;title_color=4F6182&amp;text_color=65635A&amp;icon_color=855F7A&amp;hide_border=true&amp;border_radius=16">
+      <img src="https://github-readme-stats.vercel.app/api/pin/?username=keenranlee&amp;repo=turing-complete&amp;show_owner=false&amp;description_lines_count=2&amp;bg_color=F8F5ED&amp;title_color=4F6182&amp;text_color=65635A&amp;icon_color=855F7A&amp;hide_border=true&amp;border_radius=16" alt="Turing Complete — from one NAND gate to a working CPU in the browser" width="400">
     </picture>
   </a>
   &nbsp;
