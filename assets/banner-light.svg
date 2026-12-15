@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" width="1280" height="360" role="img" aria-label="Keenran Lee — a personal corner for Minecraft, web security, badminton, creative development and quantitative finance">
+  <defs>
+    <radialGradient id="blue" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#4f6182" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#4f6182" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="lilac" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#855f7a" stop-opacity="0.17"/>
+      <stop offset="100%" stop-color="#855f7a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="peach" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#9a6a4f" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#9a6a4f" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#17160f"/>
+      <stop offset="58%" stop-color="#17160f"/>
+      <stop offset="100%" stop-color="#4f6182"/>
+    </linearGradient>
+    <pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse">
+      <path d="M64 0H0V64" fill="none" stroke="#17160f" stroke-opacity="0.055" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="360" fill="#f2efe6"/>
+  <rect width="1280" height="360" fill="url(#grid)"/>
+  <ellipse cx="1010" cy="70" rx="430" ry="250" fill="url(#blue)"/>
+  <ellipse cx="160" cy="300" rx="420" ry="250" fill="url(#lilac)"/>
+  <ellipse cx="780" cy="380" rx="360" ry="190" fill="url(#peach)"/>
+
+  <g fill="none" stroke="#17160f" stroke-opacity="0.16" stroke-width="1">
+    <path d="M0 0.5H1280"/>
+    <path d="M0 359.5H1280"/>
+    <path d="M76 76V296"/>
+    <path d="M1204 76V296"/>
+  </g>
+
+  <g font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" letter-spacing="2.4" fill="#65635a">
+    <text x="76" y="58">KEENRAN / SIGNAL</text>
+    <text x="1204" y="58" text-anchor="end">PORTFOLIO / 2026</text>
+    <text x="76" y="332" font-size="10.5" letter-spacing="1.8" fill="#65635a">MINECRAFT · WEB SECURITY · BADMINTON · CREATIVE DEVELOPMENT · QUANT FINANCE</text>
+    <text x="1204" y="332" text-anchor="end" font-size="10.5" letter-spacing="1.8" fill="#65635a">GUANGDONG / UTC+8</text>
+  </g>
+
+  <text x="76" y="188" font-family="Georgia, 'Times New Roman', serif" font-size="118" font-weight="500" letter-spacing="-5" fill="url(#name)">Keenran</text>
+  <text x="1204" y="296" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-size="104" font-style="italic" font-weight="400" letter-spacing="-5" fill="#4f6182">Lee</text>
+
+  <g transform="translate(785 138)" stroke="#855f7a" stroke-width="2.2" stroke-linecap="round" opacity="0.9">
+    <path d="M0-15V15"/>
+    <path d="M-15 0H15"/>
+    <path d="M-10.6-10.6L10.6 10.6"/>
+    <path d="M10.6-10.6L-10.6 10.6"/>
+  </g>
+
+  <path d="M76 214H1204" stroke="#17160f" stroke-opacity="0.12"/>
+</svg>
